@@ -1,0 +1,10 @@
+=== LOCALSTACKER INFRASTRUCTURE STATE ===
+
+VM [ID=1, Name=ubuntu-node-01, IP=192.168.198.133, Status=ONLINE]
+
+=== RECENT METRICS ===
+VM ID 1 at 2026-12-10T21:29:02.131541 -> CPU: 60%, RAM: 879Mi / 3.8Gi
+
+=== DEPLOYMENT HISTORY ===
+VM ID 1 | App: demo-nginx | Status: SUCCESS | Time: 2026-12-10T21:29:36.971810 | Logs: permission denied while trying to connect to the docker API at unix:///var/run/docker.sock
+VM ID 1 | App: python-web | Status: SUCCESS | Time: 2026-12-10T21:40:08.499078 | Logs: 
